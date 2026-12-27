@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "author": "Polaris MiniTower",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 20, "left": 20, "attrs": {} },
+    { "type": "wokwi-ili9341", "id": "tft", "top": -280, "left": -180, "attrs": {} },
+    { "type": "wokwi-neopixel-matrix", "id": "leds", "top": -180, "left": 160, "attrs": { "rows": "1", "cols": "16" } },
+    { "type": "wokwi-ky-040", "id": "enc", "top": 50, "left": -180, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 170, "left": -180, "attrs": { "color": "blue" } },
+    { "type": "wokwi-pushbutton", "id": "btn2", "top": 170, "left": -110, "attrs": { "color": "green" } },
+    { "type": "wokwi-pushbutton", "id": "btn3", "top": 170, "left": -40, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-pushbutton", "id": "btn4", "top": 170, "left": 30, "attrs": { "color": "red" } }
+  ],
+  "connections": [
+    [ "tft:VCC", "esp:3V3", "red", [ "v20" ] ],
+    [ "tft:GND", "esp:GND.1", "black", [ "v25" ] ],
+    [ "tft:CS", "esp:11", "orange", [ "v30" ] ],
+    [ "tft:RST", "esp:12", "white", [ "v35" ] ],
+    [ "tft:D/C", "esp:13", "yellow", [ "v40" ] ],
+    [ "tft:MOSI", "esp:14", "blue", [ "v45" ] ],
+    [ "tft:SCK", "esp:21", "purple", [ "v50" ] ],
+    [ "tft:LED", "esp:3V3", "red", [ "v55" ] ],
+    [ "leds:VCC", "esp:5V", "red", [ "v20" ] ],
+    [ "leds:GND", "esp:GND.1", "black", [ "v25" ] ],
+    [ "leds:DIN", "esp:18", "green", [ "v30" ] ],
+    [ "enc:VCC", "esp:3V3", "red", [] ],
+    [ "enc:GND", "esp:GND.1", "black", [] ],
+    [ "enc:CLK", "esp:4", "blue", [] ],
+    [ "enc:DT", "esp:5", "cyan", [] ],
+    [ "enc:SW", "esp:6", "purple", [] ],
+    [ "btn1:1.l", "esp:7", "blue", [] ],
+    [ "btn1:2.l", "esp:GND.2", "black", [] ],
+    [ "btn2:1.l", "esp:8", "green", [] ],
+    [ "btn2:2.l", "esp:GND.2", "black", [] ],
+    [ "btn3:1.l", "esp:9", "yellow", [] ],
+    [ "btn3:2.l", "esp:GND.2", "black", [] ],
+    [ "btn4:1.l", "esp:10", "red", [] ],
+    [ "btn4:2.l", "esp:GND.2", "black", [] ]
+  ]
+}
+
+
