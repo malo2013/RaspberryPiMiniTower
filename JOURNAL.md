@@ -1,3 +1,10 @@
+---
+title: "Polaris Prism Mini-Tower"
+author: "malo2013"
+description: "Custom 3D-printed mini-PC tower powered by Raspberry Pi 5 and a custom ESP32-S3 controller PCB"
+created_at: "2026-12-27"
+---
+
 # Journal de Conception — Polaris Prism Mini-Tower
 
 ### Session 1 : Architecture & Cahier des Charges (3h)
