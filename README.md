@@ -19,10 +19,26 @@ Une mini-tour PC sur mesure (**160 × 220 × 280 mm**) combinant un **Raspberry 
 
 Le projet est financé dans le cadre de **Hack Club Forge**. La nomenclature complète et les prix en USD sont indiqués dans [`BOM.csv`](./BOM.csv).
 
-Le total des montants actuellement consignés dans la BOM est de **389.72 USD**. Ce total reprend les prix listés et ne comprend pas les frais de livraison qui restent à confirmer ; ces frais ne sont pas considérés comme gratuits.
+Le total des montants actuellement consignés dans la BOM est de **389.72 USD**. Les montants ne sont pas recalculés à partir des captures ; les frais non confirmés ne sont pas supposés gratuits.
 
 ### Frais de livraison
-- **Inclus et connus :** le prix du PCB assemblé JLCPCB comprend la livraison EuroPacket. Le port relais Monraspberry est indiqué comme inclus pour l’alimentation et le refroidisseur.
-- **À confirmer :** les frais de livraison des autres articles ne sont pas précisés dans les informations actuellement disponibles.
+- **Affiché sur une capture :** Go-Pi indique 5,95 € de frais de port pour le Raspberry Pi. La capture ne précise pas si ces frais sont inclus dans le montant de 221.52 USD de la BOM.
+- **Indiqué comme inclus dans la BOM :** la ligne JLCPCB mentionne la livraison EuroPacket ; l’estimation de livraison n’est pas visible sur la capture. Le port relais Monraspberry est indiqué comme inclus pour l’alimentation et le refroidisseur.
+- **À confirmer :** la capture AliExpress affiche la livraison gratuite à partir de 10,00 € d’achat, tandis que l’écran y est affiché à 8,39 €. Les captures Amazon ne confirment pas les frais applicables à toutes les lignes ; une capture indique une livraison gratuite pour une première commande. Ces conditions ne sont pas considérées comme une livraison gratuite générale.
 
-Les captures originales des produits, prix et informations de livraison seront déposées dans [`BOM_Evidence/`](./BOM_Evidence/) lorsqu’elles seront disponibles. Aucune preuve d’achat ou capture n’est incluse pour le moment.
+### Captures de référence
+Les captures de produits, prix et livraison sont conservées dans [`Images/`](./Images/). Ce sont des captures de pages produits ou de panier, pas des reçus ni des preuves de paiement.
+
+- [Panier JLCPCB](./Images/Capture%20d%27%C3%A9cran%202026-12-27%20215415.png)
+- [Raspberry Pi 5 — Go-Pi](./Images/Capture%20d%27%C3%A9cran%202026-12-27%20215711.png)
+- [Alimentation Raspberry Pi — Monraspberry](./Images/Capture%20d%27%C3%A9cran%202026-12-27%20215936.png)
+- [Active Cooler — Monraspberry](./Images/Capture%20d%27%C3%A9cran%202026-12-27%20220034.png)
+- [Bande LED — Amazon](./Images/Capture%20d%27%C3%A9cran%202026-12-27%20220112.png)
+- [Écran tactile — AliExpress](./Images/Capture%20d%27%C3%A9cran%202026-12-27%20220531.png)
+- [Panier Amazon — encodeurs, switches et bande LED](./Images/Capture%20d%27%C3%A9cran%202026-12-27%20221102.png)
+
+Aucune capture de prix pour les plaques acryliques n’a été identifiée dans `Images/`.
+
+Les captures affichent des montants en euros, tandis que la BOM est en USD ; elles ne documentent pas le taux de conversion ni, pour chaque ligne, l’inclusion du port dans le prix USD. Les montants de la BOM sont donc conservés sans prétendre que les captures valident leur conversion. À rapprocher avant soumission, notamment pour le Raspberry Pi, l’écran, les switches, l’encodeur, la bande LED et les deux articles Monraspberry.
+
+L’index du dossier [`BOM_Evidence/`](./BOM_Evidence/) pointe vers ces captures existantes, sans les dupliquer.
