@@ -10,6 +10,10 @@ Une mini-tour PC sur mesure (**160 × 220 × 280 mm**) combinant un **Raspberry 
 
 ## Simulation Interactive
 - [Tester l'écran SPI, les LEDs et les contrôles en direct sur Wokwi](https://wokwi.com/projects/484597558460626945)
+ ## Aperçu & Rendus 3D
+![Rendu PCB et Boîtier](./Images/TON_IMAGE_1.png)
+![Simulation Wokwi](./Images/TON_IMAGE_2.png)
+
 
 ## Budget & Nomenclature
 - Voir le détail complet des composants et des fournisseurs dans [`BOM.csv`](./BOM.csv) (Total : **377.57 USD**).
