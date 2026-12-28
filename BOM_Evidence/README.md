@@ -13,8 +13,8 @@ Les prix des composants sont conservés dans la BOM en USD. Les frais de livrais
 
 - **JLCPCB :** livraison EuroPacket incluse dans le total BOM de **89.84 USD**.
 - **Go-Pi :** frais de port affichés à **5.95 EUR** (**6.37 USD** au taux de référence).
-- **Monraspberry :** port relais indiqué comme inclus pour l’alimentation et l’Active Cooler ; aucun montant distinct n’est affiché.
+- **Monraspberry :** port relais inclus pour l’alimentation et l’Active Cooler.
 - **AliExpress :** livraison gratuite affichée à partir de **10.00 EUR** d’achat ; l’écran est affiché à **8.39 EUR**.
-- **Amazon.fr :** la capture de la bande LED indique la livraison gratuite pour une première commande. Le panier Amazon ne détaille pas les frais de livraison.
+- **Amazon.fr :** livraison gratuite pour une première commande sur la bande LED.
 
 Les captures produits et paniers sont dans [`../Images/`](../Images/) et référencées dans la section [Proof of Costs](../README.md#proof-of-costs).

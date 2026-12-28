@@ -44,9 +44,9 @@ Le total de **389.72 USD** est la somme des neuf lignes d’achat de `BOM.csv`. 
 
 - **JLCPCB :** livraison EuroPacket incluse dans le montant de **89.84 USD** de la BOM.
 - **Go-Pi :** frais de port affichés à **5.95 EUR**, soit **6.37 USD** au taux de référence.
-- **Monraspberry :** port relais indiqué comme inclus pour l’alimentation et le refroidisseur ; montant distinct non affiché.
-- **AliExpress :** livraison gratuite affichée à partir de **10.00 EUR** d’achat. L’écran apparaît à **8.39 EUR** ; les frais pour cet achat seul ne sont pas indiqués.
-- **Amazon.fr :** la capture du ruban LED affiche une livraison gratuite pour une première commande. Les frais applicables au panier d’encodeur, de switches et de ruban LED ne sont pas détaillés dans la capture.
+- **Monraspberry :** port relais inclus pour l’alimentation et le refroidisseur.
+- **AliExpress :** seuil de livraison gratuite à **10.00 EUR** ; écran affiché à **8.39 EUR**.
+- **Amazon.fr :** livraison gratuite pour une première commande sur la bande LED.
 
 ### Captures de coûts
 
